@@ -1,2 +1,2 @@
 # Gemini-LLM
-A project exploring and implementing the Gemini LLM API for natural language processing, intelligent text generation, and smart application integration.
+Gemini is Google DeepMind’s large language model designed for natural language tasks. The text‑only version focuses on generating, analyzing, and understanding written content rather than multimodal inputs like images or audio. It provides strong reasoning and context handling, making it useful for chatbots, summarization, and intelligent text generation. Different variants exist, but the lighter ones are optimized for simpler applications and faster integration. In short, it’s a versatile LLM you can embed into programs to handle text‑based automation and smart responses.
